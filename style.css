@@ -1,0 +1,37 @@
+body{
+    margin: 0;
+    padding: 0;
+    background-color: black;
+}
+.navbar{
+    padding: 8px 20px;
+    justify-content: space-around;
+    display: flex;
+}
+.nav_links{
+    display: flex;
+    gap: 12px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    justify-content: end;
+}
+.nav_links a{
+    color: white;
+    padding: 5px 10px;
+    text-decoration: none;
+}
+.logo a{
+    color: rgb(135, 23, 23);
+    font-weight: bold;
+    font-size: 18px;
+    text-decoration: none;
+}
+.section{
+    color: white;
+     height: 100vh;
+    padding-top: 80px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
