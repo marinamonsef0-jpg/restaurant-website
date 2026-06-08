@@ -47,15 +47,45 @@ body{
 
 .home h1,
 .home p{
-   font-size: 30px;
-   color:rgb(243, 178, 57);
-    margin-top: 100px;
+    margin-top: 200px;
 }
 .home h1{
     margin-bottom: 10px;
+     color:rgb(243, 178, 57);
+     font-size: 40px;
+      margin-left: 70px;
 }
 
 .home p{
     margin-top: 0;
-    margin: 0;
+    margin-left: 70px;
+    color: white;
+    font-size: 20px;
+}
+.text{
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    justify-content: space-between;
+    flex-direction: row-reverse;
+    border: 3px solid rgb(0, 0, 0);
+}
+.text-test{
+    padding-bottom: 300px; 
+    margin-top: 200px;
+}
+.text-test h1{
+ color:rgb(243, 178, 57);
+ font-size: 40px;
+  margin-left: 70px;
+}
+.text-test p{
+    font-size: 20px;
+     margin-left: 70px;
+}
+img {
+    width: 500px;      /* حجم الصورة */
+    height: 500px;     /* لازم نفس العرض */
+    border-radius: 50%; /* يخليها دايرة */
+    object-fit: cover;  /* يخلي الصورة متقصّة بشكل حلو جوه الدائرة */
 }
