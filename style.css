@@ -1,4 +1,4 @@
-body{
+body,html{
     margin: 0;
     padding: 0;
     background-color: black;
@@ -34,7 +34,7 @@ body{
     padding-top: 80px;
     justify-content: center;
     align-items: center; 
-    margin-top: 0; /* شيلنا المشكلة */
+    margin-top: 0; 
 }
 .home{
      height: 100vh;
@@ -71,8 +71,16 @@ body{
     border: 3px solid rgb(0, 0, 0);
 }
 .text-test{
-    padding-bottom: 300px; 
-    margin-top: 200px;
+    margin: 0;
+    padding: 0;
+}
+
+.text-test h1{
+    margin: 0 0 20px;
+}
+
+.text-test p{
+    margin: 10px 0;
 }
 .text-test h1{
  color:rgb(243, 178, 57);
@@ -84,8 +92,45 @@ body{
      margin-left: 70px;
 }
 img {
-    width: 500px;      /* حجم الصورة */
-    height: 500px;     /* لازم نفس العرض */
-    border-radius: 50%; /* يخليها دايرة */
-    object-fit: cover;  /* يخلي الصورة متقصّة بشكل حلو جوه الدائرة */
+    width: 500px;     
+    height: 500px;     
+    border-radius: 50%; 
+    object-fit: cover;  
+}
+.menu{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+    padding: 50px;
+}
+.next{
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.card{
+    text-align: center;
+    background: #111;
+    padding: 20px;
+    border-radius: 15px;
+}
+
+.card img{
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+.card img:hover{
+    transform: scale(1.1);
+}
+
+.card h3{
+    color: orange;
+    margin: 15px 0 10px;
+}
+
+.card p{
+    color: white;
 }
